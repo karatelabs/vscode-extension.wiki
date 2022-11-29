@@ -68,3 +68,8 @@ A sample project can be found here: [karate-oas-demo](https://github.com/ptrthom
 <a href="https://youtu.be/yXSemAL6bwA"><img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/204509458-65686fe0-d3c5-45d9-a348-3901bfd535da.png"></a>
 
 # cURL and HAR Import
+
+You can double-click on unused space in the VS Code editor (tab) and use the text-editor as an import source. This works even on the JavaScript used in Postman "Tests" so that you can troubleshoot the importing of complex collections.
+
+<img height="350" src="https://user-images.githubusercontent.com/915480/204512747-b5f1b886-15be-42d0-b974-91ec8f78f98d.gif">
+
