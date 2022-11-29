@@ -61,11 +61,11 @@ Right-click in the explorer view to run all tests in a folder. You can even star
 
 # OpenAPI Import
 
-See video [here](https://youtu.be/KI94cuXyR8s). Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks).
+See video [here](https://youtu.be/_2iKwyALkvw). Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks).
 
 A sample project can be found here: [karate-oas-demo](https://github.com/ptrthomas/karate-oas-demo).
 
-<a href="https://youtu.be/KI94cuXyR8s"><img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/204509458-65686fe0-d3c5-45d9-a348-3901bfd535da.png"></a>
+<a href="https://youtu.be/_2iKwyALkvw"><img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/204509458-65686fe0-d3c5-45d9-a348-3901bfd535da.png"></a>
 
 # cURL and HAR Import
 
