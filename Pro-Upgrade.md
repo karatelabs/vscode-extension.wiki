@@ -65,4 +65,6 @@ See video [here](https://youtu.be/yXSemAL6bwA). Documentation on the new JS mock
 
 A sample project can be found here: [karate-oas-demo](https://github.com/ptrthomas/karate-oas-demo).
 
+<img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/204509458-65686fe0-d3c5-45d9-a348-3901bfd535da.png">
+
 # cURL and HAR Import
