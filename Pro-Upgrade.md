@@ -61,7 +61,7 @@ Right-click in the explorer view to run all tests in a folder. You can even star
 
 # OpenAPI Import
 
-See video [here](https://youtu.be/_2iKwyALkvw). Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks).
+All versions including Swagger support. See video [here](https://youtu.be/_2iKwyALkvw). Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks). For extra insights, refer to [this presentation at the API Specifications Conference 2022](https://youtu.be/-atUwH-EP_Y).
 
 A sample project can be found here: [karate-oas-demo](https://github.com/ptrthomas/karate-oas-demo).
 
