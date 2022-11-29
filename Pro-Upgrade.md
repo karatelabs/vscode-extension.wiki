@@ -5,6 +5,7 @@
 <td><a href="#debug">Debug</a></td>
 <td><a href="#code-folding">Code Folding</a></td>
 <td><a href="#json-formatting">JSON Formatting</a></td>
+<td><a href="#curl-and-har-import">cURL and HAR Import</a></td>
 <td><a href="#postman-import">Postman Import</a></td>
 <td><a href="#openapi-import">OpenAPI / Swagger Import</a></td>
 <tr>
@@ -20,6 +21,8 @@ Use the "Accounts" toolbar in VS Code (usually on the bottom left). See a 30 sec
 # Code Folding
 
 # JSON Formatting
+
+# cURL and HAR Import
 
 # Postman Import
 
