@@ -41,14 +41,28 @@ In Pro mode, a `Debug` codelens appears next to the `Run >>` option. Set break-p
 
 # Run Mode
 
+Easily switch run-mode.
+
+<img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/204508033-b5bef30a-c3ee-4c6d-baa1-937668254b7a.png">
+
 # Run Options
+Easily edit Karate run-options.
+
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/915480/204508355-1f30f132-60cf-406c-b9ce-e3b0ea9a2232.png">
 
 # Context Menu
+Right-click in the explorer view to run all tests in a folder. You can even start mocks (see [OpenAPI import](#openapi-import)) for more details.
+
+<img width="350" alt="image" src="https://user-images.githubusercontent.com/915480/204508520-e6a8ae02-0cce-41da-9c8e-7e6854ffd0af.png">
 
 # Postman Import
 
 <img height="350" src="https://user-images.githubusercontent.com/915480/204480195-f4068e38-a6ea-4383-a65e-eb8ac9e6b80b.gif">
 
 # OpenAPI Import
+
+See video [here](https://youtu.be/yXSemAL6bwA). Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks).
+
+A sample project can be found here: [karate-oas-demo](https://github.com/ptrthomas/karate-oas-demo).
 
 # cURL and HAR Import
