@@ -36,6 +36,8 @@ In Pro mode, a `Debug` codelens appears next to the `Run >>` option. Set break-p
 
 # Postman Import
 
+<img height="350" src="https://user-images.githubusercontent.com/915480/204480195-f4068e38-a6ea-4383-a65e-eb8ac9e6b80b.gif">
+
 # OpenAPI Import
 
 # cURL and HAR Import
