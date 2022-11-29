@@ -5,6 +5,8 @@
 <td><a href="#debug">Debug</a></td>
 <td><a href="#code-folding">Code Folding</a></td>
 <td><a href="#json-formatting">JSON Formatting</a></td>
+</tr>
+<tr>
 <td><a href="#curl-and-har-import">cURL and HAR Import</a></td>
 <td><a href="#postman-import">Postman Import</a></td>
 <td><a href="#openapi-import">OpenAPI / Swagger Import</a></td>
