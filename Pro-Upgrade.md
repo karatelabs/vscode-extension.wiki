@@ -5,6 +5,11 @@
 <td><a href="#json-formatting">JSON Formatting</a></td>
 </tr>
 <tr>
+<td><a href="#run-mode">Run Mode</a></td>
+<td><a href="#run-options">Run Options</a></td>
+<td><a href="#context-menu">Context Menu</a></td>
+</tr>
+<tr>
 <td><a href="#postman-import">Postman Import</a></td>
 <td><a href="#openapi-import">OpenAPI / Swagger Import</a></td>
 <td><a href="#curl-and-har-import">cURL and HAR Import</a></td>
@@ -33,6 +38,12 @@ In Pro mode, a `Debug` codelens appears next to the `Run >>` option. Set break-p
 # JSON Formatting
 
 <img height="350" src="https://user-images.githubusercontent.com/915480/204474431-3a77f7ae-68fe-4a5b-b0bd-8f5c137ab58b.gif">
+
+# Run Mode
+
+# Run Options
+
+# Context Menu
 
 # Postman Import
 
