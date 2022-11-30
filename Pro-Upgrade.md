@@ -22,7 +22,12 @@ Use the "Accounts" toolbar in VS Code (usually on the bottom left). See a 30 sec
 <a href="https://youtu.be/p3QDyXK4ABo"><img height="300" src="https://user-images.githubusercontent.com/915480/204451498-5e297c5b-2c93-46e9-9fd3-360a6405fc66.png"></a>
 
 # Debug
-In Pro mode, a `Debug` codelens appears next to the `Run >>` option. Set break-points and even step-back in time. Save time with the hot-reload feature without needing to re-start your flow. Interact with a live session using the VS Code debug console. See a 1 minute video [here](https://youtu.be/_BlUgR9noEI).
+* In Pro mode, a `Debug` codelens appears next to the `Run >>` option.
+* Set break-points and even step-back in time.
+* Save time with the hot-reload feature without needing to re-start your flow.
+* Interact with a live session using the VS Code debug console.
+
+See a 1 minute video [here](https://youtu.be/_BlUgR9noEI).
 
 <table>
 <tr>
@@ -40,7 +45,6 @@ In Pro mode, a `Debug` codelens appears next to the `Run >>` option. Set break-p
 <img height="350" src="https://user-images.githubusercontent.com/915480/204474431-3a77f7ae-68fe-4a5b-b0bd-8f5c137ab58b.gif">
 
 # Run Mode
-
 Easily switch run-mode.
 
 <img height="300" alt="image" src="https://user-images.githubusercontent.com/915480/204508033-b5bef30a-c3ee-4c6d-baa1-937668254b7a.png">
@@ -51,7 +55,8 @@ Easily edit Karate run-options.
 <img height="300" alt="image" src="https://user-images.githubusercontent.com/915480/204508355-1f30f132-60cf-406c-b9ce-e3b0ea9a2232.png">
 
 # Context Menu
-Right-click in the explorer view to run all tests in a folder. You can even start mocks (see [OpenAPI import](#openapi-import)) for more details.
+* Right-click in the explorer view to run all tests in a folder.
+* You can even start mocks (see [OpenAPI import](#openapi-import) for more about mocks).
 
 <img height="300" alt="image" src="https://user-images.githubusercontent.com/915480/204508520-e6a8ae02-0cce-41da-9c8e-7e6854ffd0af.png">
 
@@ -61,15 +66,26 @@ Right-click in the explorer view to run all tests in a folder. You can even star
 
 # OpenAPI Import
 
-All versions including Swagger support. See video [here](https://youtu.be/_2iKwyALkvw). Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks). For extra insights, refer to [this presentation at the API Specifications Conference 2022](https://youtu.be/-atUwH-EP_Y).
+* All versions including Swagger support.
+* Documentation on the new JS mocks in Karate can be found [here](https://github.com/karatelabs/karate/wiki/Karate-JavaScript-Mocks).
+* For extra insights, refer to [this presentation at the API Specifications Conference 2022](https://youtu.be/-atUwH-EP_Y).
+* A sample project can be found here: [karate-oas-demo](https://github.com/ptrthomas/karate-oas-demo).
 
-A sample project can be found here: [karate-oas-demo](https://github.com/ptrthomas/karate-oas-demo).
+See video [here](https://youtu.be/_2iKwyALkvw).
 
 <a href="https://youtu.be/_2iKwyALkvw"><img height="350" alt="image" src="https://user-images.githubusercontent.com/915480/204509458-65686fe0-d3c5-45d9-a348-3901bfd535da.png"></a>
 
 # cURL and HAR Import
 
-You can double-click on unused space in the VS Code editor (tab) and use the text-editor as an import source. This works even on the JavaScript used in Postman "Tests" so that you can troubleshoot the importing of complex collections.
+* You can double-click on unused space in the VS Code editor (tab) and use the text-editor as an import source.
+* This works even on the JavaScript used in Postman "Tests" so that you can troubleshoot the importing of complex collections.
+* All supported formats supported via plain-text this way:
+  * cURL
+  * HAR
+  * Postman
+    * Collections
+    * Tests / Assertions JS
+  * Swagger
+  * OpenAPI
 
 <img height="350" src="https://user-images.githubusercontent.com/915480/204512747-b5f1b886-15be-42d0-b974-91ec8f78f98d.gif">
-
