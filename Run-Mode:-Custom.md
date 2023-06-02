@@ -10,10 +10,10 @@ To use this in Visual Studio Code, you have to switch the "Run Mode" in the exte
 
 This is an example of using `karate.jar` in the workspace root:
 
-`java -cp .:karate.jar com.intuit.karate.Main ${karateArgs}`
+`java -cp .;karate.jar com.intuit.karate.Main ${karateArgs}`
 
 To add extra JAR files to the [classpath](https://karatelabs.github.io/karate/karate-netty/#custom-classpath) such as [Karate Robot](https://github.com/karatelabs/karate/wiki/Karate-Robot-Windows-Install-Guide) you can edit the value of the "Run: Mode Custom" to something like this:
 
-`java -cp .:karate.jar:karate-robot.jar com.intuit.karate.Main ${karateArgs}`
+`java -cp .;karate.jar;karate-robot.jar com.intuit.karate.Main ${karateArgs}`
 
-You will need to replace `:` with `;` if on Windows.
+You will need to replace `;` with `:` if on Linux or a Mac.
