@@ -6,6 +6,10 @@ To use this in Visual Studio Code, you have to switch the "Run Mode" in the exte
 
 <img height="300" src="https://github.com/karatelabs/karate-vscode-extension/assets/915480/7af37dda-2028-42b7-9c1f-fa6451547949">
 
+To add extra JAR files to the class path such as [Karate Robot](https://github.com/karatelabs/karate/wiki/Karate-Robot-Windows-Install-Guide) you can edit the value of the "Run: Mode Custom" to something like this:
 
+`java -cp .:karate.jar:karate-robot.jar com.intuit.karate.Main  ${karateArgs}`
+
+You will need to replace `:` with `;` if on Windows.
 
 
