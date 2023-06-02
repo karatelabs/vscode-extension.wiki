@@ -1,0 +1,9 @@
+For convenience, the Karate Visual Studio Code extension bundles and embeds the latest version of Karate. Teams maintaining large test-suites using advanced features may want to "lock-down" the version of Karate used, which is important when collaborating within a team and running tests in Continuous Integration.
+
+To do this, you have to switch the "Run Mode" in the extension settings to use "custom" (instead of "bundled") as shown below.
+
+<img height="300" src="https://github.com/karatelabs/karate-vscode-extension/assets/915480/7af37dda-2028-42b7-9c1f-fa6451547949">
+
+You can get the specific version of Karate you need by following the instructions here: [Standalone JAR](https://github.com/karatelabs/karate/wiki/Get-Started:-Other-Runtime-Options#standalone-jar).
+
+
