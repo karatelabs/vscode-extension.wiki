@@ -16,4 +16,4 @@ To add extra JAR files to the [classpath](https://karatelabs.github.io/karate/ka
 
 `java -cp .;karate.jar;karate-robot.jar com.intuit.karate.Main ${karateArgs}`
 
-You will need to replace `;` with `:` if on Linux or a Mac.
+You will need to use `:` (colon) instead of `;` (semicolon) if on Linux or a Mac.
