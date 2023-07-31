@@ -2,7 +2,7 @@ For convenience, the Karate Visual Studio Code extension bundles and embeds the 
 
 You can get the specific version of Karate you need by following the instructions here: [Standalone JAR](https://github.com/karatelabs/karate/wiki/Get-Started:-Other-Runtime-Options#standalone-jar).
 
-To use this in Visual Studio Code, you have to switch the "Run Mode" in the extension settings to use "custom" (instead of "bundled") as shown below.
+To use this in Visual Studio Code, you have to switch the "Run Mode" in the extension settings to use "custom" (instead of "bundled") as shown below. For instructions on how to get to the extension settings, refer to [this link](https://github.com/karatelabs/karate-vscode-extension/issues/14#issuecomment-1658142857).
 
 <img height="300" src="https://github.com/karatelabs/karate-vscode-extension/assets/915480/7af37dda-2028-42b7-9c1f-fa6451547949">
 
