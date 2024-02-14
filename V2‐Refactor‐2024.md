@@ -1,6 +1,6 @@
 # Highlights
 * Delegate to [VS Code Java debug support](https://github.com/microsoft/vscode-java-debug) when available. This allows us to reduce the size of the extension and focus more on Karate capabilities
-* Much better support Java teams using Maven and Gradle projects
+* Much better support for Java teams using Maven and Gradle projects
 * No need to manually add a JAR file to your classpath for debugging. The extension bundles the debug-server runtime.
 * Lightweight 3MB instead of 100MB, since we don't bundle the Karate and Java runtimes any more
 * Re-designed VS Code Launch Configuration support - this covers all use cases (switching environments, tags, threads) and we don't need the "run mode switcher" any more, which was confusing
