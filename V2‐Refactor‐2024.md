@@ -15,6 +15,7 @@
 * Autocomplete and click-to-navigate for "called" files
 * Paste cURL command and instantly convert to Karate snippet
 * Better auto-complete in JS contexts (e.g. `karate.`)
+* Better auto-complete in file contexts (e.g. `read`, `karate.call()`)
 * Deep OpenAPI / Swagger support
 * Hover over code during a debug session to see values
 * Karate break-points work even within a "standard" Java debug session (requires Karate 1.5.0.RC3 or greater)
