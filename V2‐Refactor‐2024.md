@@ -9,6 +9,7 @@
 * Option to apply a license completely offline, without needing internet access (air-gapped), which is of interest for enterprises with strict security compliance needs
 
 # Coming Soon
+* Debug Karate tests even in a session started from a Java runner
 * Parser re-write from the ground-up, that includes JS support
 * Variable references
 * Autocomplete and click-to-navigate for "called" files
