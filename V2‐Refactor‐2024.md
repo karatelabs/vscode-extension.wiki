@@ -1,6 +1,8 @@
 # Highlights
 * Delegate to [VS Code Java debug support](https://github.com/microsoft/vscode-java-debug) when available. This allows us to reduce the size of the extension and focus more on Karate capabilities
 * Much better support for Java teams using Maven and Gradle projects
+* Debug Karate tests even in a session started from a Java runner or unit-test
+* Karate break-points work even within a "standard" Java debug session (requires Karate 1.5.0.RC3 or greater)
 * No need to manually add a JAR file to your classpath for debugging. The extension bundles the debug-server runtime.
 * Lightweight 3MB instead of 100MB, since we don't bundle the Karate and Java runtimes any more
 * Re-designed VS Code Launch Configuration support - this covers all use cases (switching environments, tags, threads) and we don't need the "run mode switcher" any more, which was confusing
@@ -10,7 +12,6 @@
 * Option to apply a license completely offline, without needing internet access (air-gapped), which is of interest for enterprises with strict security compliance needs
 
 # Coming Soon
-* Debug Karate tests even in a session started from a Java runner or unit-test
 * Parser re-write from the ground-up, that includes JS support
 * Variable references
 * Autocomplete and click-to-navigate for "called" files
@@ -19,5 +20,4 @@
 * Better auto-complete in file contexts (e.g. `read`, `karate.call()`)
 * Deep OpenAPI / Swagger support
 * Hover over code during a debug session to see values
-* Karate break-points work even within a "standard" Java debug session (requires Karate 1.5.0.RC3 or greater)
 * (Feasibility to be confirmed) Debug JavaScript within Karate features
