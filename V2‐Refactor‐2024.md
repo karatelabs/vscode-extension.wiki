@@ -1,6 +1,6 @@
 > The 2024 Plugin has been released !
 
-## version 2.0.1 - [available now](https://marketplace.visualstudio.com/items?itemName=karatelabs.karate)
+## version 2.0.1 - [available now](https://github.com/karatelabs/vscode-extension)
 
 # Highlights
 * Delegate to [VS Code Java debug support](https://github.com/microsoft/vscode-java-debug) when available. This allows us to reduce the size of the extension and focus more on Karate capabilities
