@@ -1,4 +1,7 @@
-For convenience, the Karate Visual Studio Code extension bundles and embeds the latest version of Karate. Teams maintaining large test-suites using advanced features may want to "lock-down" the version of Karate used, which is important when collaborating within a team and running tests in Continuous Integration.
+> [!CAUTION]
+> <b>These instructions are valid only for [Karate 1.5.2](https://github.com/karatelabs/karate/tree/v1/karate-robot).</b>
+> The Windows desktop support is [not part of v2](https://github.com/karatelabs/karate/blob/main/docs/MIGRATION_GUIDE.md#desktop-automation-karate-robot).
+> <br/> Please [contact us](https://karatelabs.io/contact-us) if you have an enterprise or support requirement
 
 You can get the specific version of Karate you need by following the instructions here: [Standalone JAR](https://github.com/karatelabs/karate/wiki/Get-Started:-Other-Runtime-Options#standalone-jar).
 
